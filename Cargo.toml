@@ -35,5 +35,5 @@ dav1d-sys = { version = "0.9.1", path = "dav1d-sys" }
 libc = "0.2"
 md5 = "0.8"
 static_assertions = "1"
-system-deps = "9"
+system-deps = "10"
 winnow-args = "0.6"
